@@ -7,7 +7,7 @@
 
 import Foundation
 
-struct Posts:Identifiable,Codable{//Domain layer
+struct Posts:Identifiable,Codable{
     var id : Int
     var userId : Int
     var title : String

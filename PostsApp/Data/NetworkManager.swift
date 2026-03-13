@@ -34,7 +34,7 @@ class NetworkManager:ObservableObject{
                 }
                 else{
                     let decoder = JSONDecoder()
-                    if expectedArray{//Array
+                    if expectedArray{
                         if let safeData = data{
                             do{
                                 print("Data received")
@@ -42,20 +42,19 @@ class NetworkManager:ObservableObject{
                                 DispatchQueue.main.async{
                                     self.posts = result
                                 }
-                                
                             }
                             catch{
                                 print(error.localizedDescription)
                             }
                         }
                         
-                    }else{//Object
+                    }else{
                         if let safeData = data{
                             do{
                                 print("Data received")
                                 let result = try decoder.decode(Posts.self, from: safeData)
                                 DispatchQueue.main.async{
-                                    self.posts = [result] // new array contains one item
+                                    self.posts = [result]
                                 }
                                 
                             }
@@ -74,3 +73,6 @@ class NetworkManager:ObservableObject{
         
     }
 }
+
+    
+    

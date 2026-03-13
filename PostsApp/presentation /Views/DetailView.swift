@@ -10,7 +10,6 @@ import SwiftUI
 struct DetailView: View {
     let postId: Int
     @StateObject var viewModel = DetailViewModel()
-    
 //    @ObservedObject var networkManager:NetworkManager
     @State var didLoad = false
 
