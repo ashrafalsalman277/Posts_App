@@ -3,7 +3,6 @@
 //  PostsApp
 //
 //  Created by Ashraf alsalman on 12/03/2026.
-//
 
 import SwiftUI
 
@@ -13,7 +12,6 @@ struct ContentView: View {
     
     var body: some View {
         NavigationStack{
-            
             List(viewModel.posts){post in
                 NavigationLink(destination: DetailView(postId: post.id)){
                     HStack{
@@ -21,7 +19,6 @@ struct ContentView: View {
                         Text("\(post.title)")
                     }
                 }
-                
             }
             .navigationTitle("Posts")
             .onAppear(){

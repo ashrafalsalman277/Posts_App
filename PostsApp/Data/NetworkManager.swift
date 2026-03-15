@@ -13,7 +13,6 @@ class NetworkManager:ObservableObject{
     
     let url = "https://jsonplaceholder.typicode.com/posts"
     
-    
     func fetchData(id:Int){
         let completeURL = "\(url)/\(id)"
         PerformRequest(urlString: completeURL,expectedArray: false)
@@ -63,14 +62,10 @@ class NetworkManager:ObservableObject{
                             }
                         }
                     }
-                    
-                    
                 }
             }
             task.resume()
-            
         }
-        
     }
 }
 
