@@ -29,7 +29,7 @@ class FavoritesManager{
 
     }
     
-    func isFavorite(postID:Int)-> Bool{
+     func isFavorite(postID:Int)-> Bool{
         let checkArr = getAllFav()
         return checkArr.contains(postID)
     }

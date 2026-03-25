@@ -7,7 +7,9 @@
 import SwiftUI
 
 struct ContentView: View {
-//    @StateObject var networkManager = NetworkManager()
+    
+    @ObservedObject var locManager = LocalizationManager.shared
+    
     @StateObject var viewModel = PostsViewModel()
     
     var body: some View {
@@ -21,12 +23,51 @@ struct ContentView: View {
                 }
             }
             .navigationTitle("Posts")
-            .onAppear(){
+            .onAppear {
                 viewModel.loadPosts()
+                print(locManager.language)
+            }
+            .toolbar{
+                ToolbarItem(placement: .navigationBarTrailing) {
+                    NavigationLink(destination: FavouriteView()) {
+                        Image(systemName: "heart.fill")
+                            .frame(width: 20, height: 20, alignment: .center)
+                            .foregroundColor(Color.red)
+                    }
+                }
+                ToolbarItem(placement: .navigationBarLeading) {
+                    Menu {
+                        Button{
+                            LocalizationManager.shared.setLanguage("en")
+                        }label:{
+                            HStack{
+                                Text("English")
+                                if locManager.language == "en"{
+                                    Image(systemName: "checkmark")
+                                }
+                            }
+                        }
+                        Button{
+                            LocalizationManager.shared.setLanguage("ar")                        }label:{
+                                HStack{
+                                    Text("Arabic")
+                                    if locManager.language == "ar"{
+                                        Image(systemName: "checkmark")
+                                    }
+                                }
+                                
+                            }
+                        
+                    } label: {
+                        Image(systemName: "globe")
+                            .imageScale(.large)
+                    }
+                }
+                
             }
         }
-    }
         
+    }
 }
 
 #Preview {

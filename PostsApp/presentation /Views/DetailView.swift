@@ -19,12 +19,13 @@ struct DetailView: View {
     
     var body: some View {
         VStack(spacing: 20) {
-            if let post = viewModel.posts.first {
+            if let post = viewModel.post {
                 Text(post.title).font(.title).bold()
                 Text(post.body).font(.body)
                 
                 Spacer()
                 
+               
                 Button {
                     viewModel.toggleFav(postID: post.id)
                     isFavorite.toggle()
@@ -52,7 +53,6 @@ struct DetailView: View {
         .padding()
         .onAppear {
             viewModel.loadDataForOnePost(id: postId)
-
             isFavorite = viewModel.isFav(postID: postId)
         }
     }

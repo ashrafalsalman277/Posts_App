@@ -1,0 +1,51 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@" : {
+
+    },
+    "%lld" : {
+
+    },
+    "Add to Favorites" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أضف الى المفضلة"
+          }
+        }
+      }
+    },
+    "Arabic" : {
+
+    },
+    "English" : {
+
+    },
+    "Post Number : %lld" : {
+
+    },
+    "Posts" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المنشورات "
+          }
+        }
+      }
+    },
+    "Saved to Favorites" : {
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تم الحفظ في المفضلة "
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

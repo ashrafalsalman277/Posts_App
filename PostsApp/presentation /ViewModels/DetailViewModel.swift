@@ -11,18 +11,35 @@ import Combine
 class DetailViewModel:ObservableObject{
     
     let userDefault = UserDefaults.standard
+    @Published var post : Posts?
 
-    @Published var posts : [Posts] = []
-    let networkManager = NetworkManager()
     let favManager = FavoritesManager()
     
-    init(){
-        networkManager.$posts.assign(to: &$posts)
+
+    
+    
+    
+    func loadDataForOnePost(id:Int) {
+        API_Handler.shared.request(endpoint: "/posts/\(id)") { (result: Result<Posts, APIErrors>) in
+            
+            switch result {
+            case .success(let fetchedPosts):
+                self.post = fetchedPosts
+                
+            case .failure(let error):
+                print(error.localizedDescription)
+            }
+           
+            
+        }
+   
     }
     
-    func loadDataForOnePost(id:Int){
-        networkManager.fetchData(id: id)
-    }
+    
+    
+//    func loadDataForOnePost(id:Int){
+//        networkManager.fetchData(id: id)
+//    }
     
     func toggleFav(postID:Int){
         favManager.toggleFav(postId: postID)
