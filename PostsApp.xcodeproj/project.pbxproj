@@ -7,17 +7,34 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		93A509166E1B8067A0E05ABA /* Pods_PostsApp.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A24841528A5040721E1B585E /* Pods_PostsApp.framework */; };
 		DCC377B92F694C0D0087CB1F /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = DCC377B82F694C0D0087CB1F /* Localizable.xcstrings */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		7E36B0BB692B8AB00A4D0E87 /* Pods-PostsApp.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PostsApp.debug.xcconfig"; path = "Target Support Files/Pods-PostsApp/Pods-PostsApp.debug.xcconfig"; sourceTree = "<group>"; };
+		9F8CF527623924BEE0A8411A /* Pods-PostsApp.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-PostsApp.release.xcconfig"; path = "Target Support Files/Pods-PostsApp/Pods-PostsApp.release.xcconfig"; sourceTree = "<group>"; };
+		A24841528A5040721E1B585E /* Pods_PostsApp.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_PostsApp.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		DC3A9B052F62D5F800E7D509 /* PostsApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PostsApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		DCC377B82F694C0D0087CB1F /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		DC7A5B7C2F791C7500E7C62E /* Exceptions for "PostsApp" folder in "PostsApp" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = DC3A9B042F62D5F800E7D509 /* PostsApp */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		DC3A9B072F62D5F800E7D509 /* PostsApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				DC7A5B7C2F791C7500E7C62E /* Exceptions for "PostsApp" folder in "PostsApp" target */,
+			);
 			path = PostsApp;
 			sourceTree = "<group>";
 		};
@@ -28,18 +45,38 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				93A509166E1B8067A0E05ABA /* Pods_PostsApp.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		36466A9743C6537FCB3D0AD4 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				7E36B0BB692B8AB00A4D0E87 /* Pods-PostsApp.debug.xcconfig */,
+				9F8CF527623924BEE0A8411A /* Pods-PostsApp.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		AE4DFB7710C8E76CCFA0C0B1 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A24841528A5040721E1B585E /* Pods_PostsApp.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		DC3A9AFC2F62D5F800E7D509 = {
 			isa = PBXGroup;
 			children = (
 				DCC377B82F694C0D0087CB1F /* Localizable.xcstrings */,
 				DC3A9B072F62D5F800E7D509 /* PostsApp */,
 				DC3A9B062F62D5F800E7D509 /* Products */,
+				36466A9743C6537FCB3D0AD4 /* Pods */,
+				AE4DFB7710C8E76CCFA0C0B1 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -58,9 +95,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = DC3A9B102F62D5FB00E7D509 /* Build configuration list for PBXNativeTarget "PostsApp" */;
 			buildPhases = (
+				59035C02CAD64B04B0CECA17 /* [CP] Check Pods Manifest.lock */,
 				DC3A9B012F62D5F800E7D509 /* Sources */,
 				DC3A9B022F62D5F800E7D509 /* Frameworks */,
 				DC3A9B032F62D5F800E7D509 /* Resources */,
+				A366386EE966AA8462D86999 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -70,8 +109,6 @@
 				DC3A9B072F62D5F800E7D509 /* PostsApp */,
 			);
 			name = PostsApp;
-			packageProductDependencies = (
-			);
 			productName = PostsApp;
 			productReference = DC3A9B052F62D5F800E7D509 /* PostsApp.app */;
 			productType = "com.apple.product-type.application";
@@ -121,6 +158,52 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		59035C02CAD64B04B0CECA17 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-PostsApp-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		A366386EE966AA8462D86999 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-PostsApp/Pods-PostsApp-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-PostsApp/Pods-PostsApp-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-PostsApp/Pods-PostsApp-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		DC3A9B012F62D5F800E7D509 /* Sources */ = {
@@ -256,13 +339,18 @@
 		};
 		DC3A9B112F62D5FB00E7D509 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7E36B0BB692B8AB00A4D0E87 /* Pods-PostsApp.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = PostsApp/PostsApp.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = L8U6439WP8;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PostsApp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -283,13 +371,18 @@
 		};
 		DC3A9B122F62D5FB00E7D509 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9F8CF527623924BEE0A8411A /* Pods-PostsApp.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = PostsApp/PostsApp.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = L8U6439WP8;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = PostsApp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;

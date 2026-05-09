@@ -10,12 +10,14 @@ import Foundation
 class NetworkManager:ObservableObject{
     
     @Published var posts : [Posts] = []
+    let notificationService = NotificationService()
     
     let url = "https://jsonplaceholder.typicode.com/posts"
     
     func fetchData(id:Int){
         let completeURL = "\(url)/\(id)"
         PerformRequest(urlString: completeURL,expectedArray: false)
+        notificationService.sendNotification(title: "Donee!!", body: "posts updated")
     }
     
     func fetchData(){

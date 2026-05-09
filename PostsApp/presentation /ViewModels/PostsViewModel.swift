@@ -11,6 +11,7 @@ import Combine
 class PostsViewModel:ObservableObject{
     
     @Published var posts : [Posts] = []
+    let service = NotificationService()
     
     func loadPosts() {
         API_Handler.shared.request(endpoint: "/posts") { (result: Result<[Posts], APIErrors>) in
@@ -26,6 +27,9 @@ class PostsViewModel:ObservableObject{
             
         }
    
+    }
+    func sendNotificaton(){
+        self.service.sendNotification(title: "Done!!", body: "Test Notification")
     }
     
 }

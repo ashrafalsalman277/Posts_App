@@ -45,6 +45,9 @@
           }
         }
       }
+    },
+    "Test notification" : {
+
     }
   },
   "version" : "1.0"

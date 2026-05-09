@@ -23,6 +23,7 @@ class API_Handler{
             request.httpMethod = "GET"
             
             let URLSession = URLSession(configuration: .ephemeral)
+            
             let task = URLSession.dataTask(with: request) { data, response, error in
                 if error != nil{
                     completion(.failure(.connectionError))

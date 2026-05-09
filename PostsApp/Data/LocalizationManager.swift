@@ -6,6 +6,7 @@
 //
 
 import Foundation
+import UIKit
 
 class LocalizationManager: ObservableObject {
     
@@ -23,5 +24,6 @@ class LocalizationManager: ObservableObject {
     
     func setLanguage(_ lang: String) {
         language = lang
+        UIView.appearance().semanticContentAttribute = language == "ar" ? .forceRightToLeft : .forceLeftToRight
     }
 }

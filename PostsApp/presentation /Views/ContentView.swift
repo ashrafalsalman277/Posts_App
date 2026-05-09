@@ -48,7 +48,7 @@ struct ContentView: View {
                             }
                         }
                         Button{
-                            LocalizationManager.shared.setLanguage("ar")                        }label:{
+                            LocalizationManager.shared.setLanguage("ar")                 }label:{
                                 HStack{
                                     Text("Arabic")
                                     if locManager.language == "ar"{
